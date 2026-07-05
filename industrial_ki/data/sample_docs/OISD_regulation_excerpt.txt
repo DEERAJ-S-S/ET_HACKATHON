@@ -1,0 +1,64 @@
+[PAGE 1]
+OIL INDUSTRY SAFETY DIRECTORATE OISD
+STANDARD OISD-STD-116
+FIRE PROTECTION FOR PETROLEUM REFINERIES AND OIL GAS PROCESSING PLANTS
+Relevant Excerpts for Rotating Equipment and Cooling Water Systems
+
+SECTION 4 ROTATING EQUIPMENT SAFETY REQUIREMENTS
+
+4.1 Centrifugal Pumps General Requirements
+All centrifugal pumps handling flammable or toxic fluids shall be provided with:
+(a) Double mechanical seals or tandem seals with seal pot for hazardous duty
+(b) Vibration monitoring with alarm at 7.1 mm/s and trip at 12.5 mm/s for pumps above 75 kW
+(c) Bearing temperature monitoring with alarm at 80 deg C and trip at 95 deg C
+(d) Low flow protection to prevent dry running and seal damage
+(e) Automatic standby pump start on failure of duty pump
+
+4.2 Cooling Water Systems Requirements
+(a) Minimum two pumps shall be provided, one duty and one standby
+(b) Standby pump shall be exercised monthly for minimum 2 hours to verify readiness
+(c) Pump isolation valves shall be operable by a single operator. If torque required exceeds 35 Nm the valve must be repaired before next maintenance on connected equipment.
+(d) Cooling water quality shall be monitored monthly for pH range 7.0 to 8.5, silica maximum 150 ppm, conductivity and microbial count
+
+[PAGE 2]
+SECTION 5 INSPECTION AND MAINTENANCE REQUIREMENTS
+
+5.1 Inspection Frequency for Critical Rotating Equipment
+(a) Daily: Operator rounds with documented readings in shift log
+(b) Monthly: Formal inspection by qualified mechanical inspector with written report
+(c) Annual: Detailed internal inspection during planned shutdown
+(d) Vibration analysis: Monthly for critical pumps. Weekly if vibration shows increasing trend.
+
+5.2 Non-Conformance Classification
+All inspection findings shall be classified as:
+Category A Critical: Equipment must shut down immediately. No restart without written clearance.
+Category B Major: Must be rectified within 30 days. Written justification required for extension.
+Category C Minor: Must be rectified within 90 days.
+
+5.3 Corrective Action Tracking
+All corrective actions shall be tracked in the maintenance management system.
+Overdue corrective actions shall be escalated to Plant Manager after 50 percent of allowable time.
+
+[PAGE 3]
+SECTION 6 PERMIT TO WORK SYSTEM
+
+6.1 Work Requiring Permit To Work PTW
+A valid PTW must be obtained before:
+(a) Any work on rotating equipment requiring isolation or opening the casing
+(b) Work in noise zones above 85 dB(A)
+(c) Confined space entry
+(d) Hot work welding grinding cutting within 15 metres of flammable equipment
+(e) Work on pressurised or energised systems
+
+6.2 Isolation Requirements LOTO
+Equipment shall be isolated using Lockout Tagout per OISD-GDN-192:
+(a) De-energise motor with confirmation by authorised electrical person
+(b) Physically lock isolation valves in closed position
+(c) Confirm zero pressure on suction and discharge gauges
+(d) Signed declaration from isolating person and job supervisor before work begins
+
+6.3 PTW Validity Periods
+Hot work permits: Maximum 8 hours, one shift only.
+Cold work permits: Maximum 24 hours.
+All permits must be closed before end of the shift in which work was completed.
+Permits cannot be carried over to next shift without re-authorisation.

@@ -1,0 +1,16 @@
+venv/
+**/venv/
+industrial_ki/venv/
+industrial_ki/backend/venv/
+industrial_ki/frontend/node_modules/
+industrial_ki/__pycache__/
+industrial_ki/backend/__pycache__/
+industrial_ki/compliance/__pycache__/
+industrial_ki/chroma_db/
+industrial_ki/uploads/
+industrial_ki/.env
+industrial_ki/graph_data.json
+*.pyc
+*.dll
+*.so
+.DS_Store

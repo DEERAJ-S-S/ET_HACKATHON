@@ -1,0 +1,70 @@
+[PAGE 1]
+INSPECTION REPORT
+Report No: IR-2024-0312
+Date: 12-March-2024
+Inspector: R. Krishnamurthy Sr. Mechanical Inspector
+Area: Cooling Water System Area 4B
+Equipment Inspected: P-201, P-202, HE-101, V-301, V-302
+
+[PAGE 2]
+PUMP P-201 INSPECTION FINDINGS
+
+Visual Inspection:
+- Mild surface corrosion on suction flange, non-structural and cosmetic only
+- Mechanical seal leakage 3 drops per minute, within acceptable limit of 5
+- Coupling guard in good condition
+- Foundation bolts all tight, no cracking in grouting
+
+Performance Check:
+- Flow rate 242 m3/hr versus design 250 m3/hr, 3.2 percent below design, MARGINAL
+- Discharge pressure 4.1 bar versus design 4.3 bar, MARGINAL
+- Motor current 74 A versus baseline 72 A, slight increase indicating wear
+- Bearing temperature 68 deg C, limit 75 deg C, ACCEPTABLE
+- Vibration 3.4 mm/s versus baseline 2.8 mm/s and alarm limit 7.1 mm/s, INCREASING TREND
+
+Recommendation: Schedule impeller inspection at next planned shutdown April 2024.
+Vibration trend increasing, early stage impeller wear suspected. Monitor weekly.
+
+[PAGE 3]
+PUMP P-202 STANDBY INSPECTION FINDINGS
+
+P-202 is standby backup for P-201. Found in good condition.
+Last exercise run: 28-Feb-2024, duration 2 hours.
+Bearing temperature during exercise: 63 deg C, ACCEPTABLE.
+Status: Ready for immediate standby service. No issues found.
+
+HEAT EXCHANGER HE-101 INSPECTION FINDINGS
+Shell and tube heat exchanger, cooling water on shell side.
+External corrosion on shell: minor, painted and treated.
+Shell temperatures: 32 deg C inlet and 28 deg C outlet versus design 30 and 26.
+Temperature approach 2 deg C above design, possible fouling in tubes.
+Recommendation: Plan chemical cleaning of HE-101 tubes at next shutdown.
+Fouling factor estimated at 1.4 times design value.
+
+[PAGE 4]
+VALVE V-301 INSPECTION FINDINGS
+Gate valve, cooling water header isolation.
+Handwheel operation: smooth, no binding.
+Packing: slight weep, tighten gland by half a turn.
+Status: ACCEPTABLE
+
+VALVE V-302 INSPECTION FINDINGS
+Gate valve, P-201 suction isolation.
+Handwheel operation: STIFF, currently requires two-person operation.
+HIGH PRIORITY issue. Per OISD requirements, isolation valves must be operable
+by a single operator. Torque required exceeds 35 Nm limit.
+Recommendation: Lubricate stem and replace packing at next shutdown.
+MANDATORY before next maintenance activity on P-201.
+
+[PAGE 5]
+SAFETY OBSERVATIONS
+
+1. Safety shower in Area 4B tested: water flow adequate. PASS.
+2. Permit-to-work board at pump house entry: current and legible.
+3. Noise level in pump house: 88 dB(A), exceeds 85 dB(A) action level.
+   Hearing protection MANDATORY in this area.
+4. Emergency stop for P-201 tested: confirmed functional.
+5. LOTO stations: all padlocks present and accounted for.
+
+OVERALL STATUS: ACCEPTABLE with above recommendations actioned.
+Next Scheduled Inspection: September 2024

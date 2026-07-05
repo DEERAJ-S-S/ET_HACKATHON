@@ -1,0 +1,84 @@
+[PAGE 1]
+MAINTENANCE MANUAL - COOLING WATER PUMP P-201
+Document No: MM-P201-001 | Revision: 3 | Date: Jan 2024
+Equipment Tag: P-201
+Location: Cooling Water Pump House, Area 4B
+
+GENERAL DESCRIPTION
+Pump P-201 is a horizontal centrifugal pump for circulating cooling water to heat exchanger HE-101.
+Rated Flow: 250 m3/hr
+Rated Head: 45 metres
+Motor: 55 kW, 415V, 3-phase
+Impeller Diameter: 320 mm
+Seal Type: Mechanical seal single
+Bearing Type: Anti-friction grease-lubricated
+
+[PAGE 2]
+TORQUE SPECIFICATIONS
+Impeller bolt torque: 85 Nm using Grade 8.8 bolts M16
+Casing bolt torque: 120 Nm using Grade 8.8 bolts M20
+Bearing housing bolts: 45 Nm M12
+Motor coupling bolts: 30 Nm M10
+
+IMPORTANT: Always use a calibrated torque wrench.
+Over-torquing impeller bolts will cause cracking of the impeller hub.
+Cross-tighten casing bolts in star pattern for even gasket compression.
+
+[PAGE 3]
+PREVENTIVE MAINTENANCE SCHEDULE
+Daily Checks:
+- Suction and discharge pressure gauges
+- Bearing temperature max 75 deg C
+- Unusual vibration or noise
+- Mechanical seal leakage max 5 drops per minute acceptable
+- Motor current baseline 72 A at 250 m3/hr
+
+Weekly Checks:
+- Grease bearings with Shell Alvania EP2, 5g per bearing
+- Coupling alignment max offset 0.05 mm radial and 0.02 mm angular
+- Seal flush piping for blockage
+
+Monthly Checks:
+- Vibration analysis baseline 2.8 mm/s at bearing housing, alarm at 7.1 mm/s, trip at 12.5 mm/s
+- Thermographic scan of motor and bearings
+- Performance curve check against design
+
+[PAGE 4]
+FAILURE MODES AND CORRECTIVE ACTIONS
+
+1. Mechanical Seal Failure
+Symptoms: Leakage more than 20 drops per minute, overheating
+Causes: Dry running, cavitation, misalignment
+Action: Replace seal assembly Part No MS-P201-001
+
+2. Bearing Failure
+Symptoms: Vibration above 7.1 mm/s, temperature above 85 deg C, noise
+Causes: Inadequate lubrication, misalignment, contamination
+Action: Replace bearing set Part No BR-P201-SKF-6312
+
+3. Impeller Wear
+Symptoms: Reduced flow, increased power consumption
+Causes: Cavitation, erosion, corrosion
+Action: Replace if clearance exceeds 1.5 mm
+
+4. Cavitation
+Symptoms: Crackling noise, pitting, fluctuating pressure
+Causes: Low suction pressure, blocked strainer, high water temperature
+Action: Check NPSH, clean suction strainer, check isolation valve V-302
+
+[PAGE 5]
+HISTORICAL FAILURES FOR P-201
+
+Date 15-Mar-2023: Mechanical seal failure due to dry running.
+Root Cause: Isolation valve V-302 not fully opened after maintenance.
+Corrective Action: Added checklist step to verify V-302 open before pump start.
+
+Date 22-Aug-2023: Drive end bearing failure, vibration reached 8.2 mm/s before shutdown.
+Root Cause: Grease contamination with water ingress through seal.
+Corrective Action: Upgraded to sealed bearing, increased greasing to every 3 days.
+
+Date 10-Jan-2024: Impeller erosion, clearance 1.8 mm exceeding 1.5 mm limit.
+Root Cause: Cooling tower makeup water silica content elevated above 150 ppm.
+Corrective Action: Impeller replaced, water treatment programme reviewed.
+
+NEXT SCHEDULED OVERHAUL: July 2024
